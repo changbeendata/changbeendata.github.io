@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SILVER</title>
+  <meta name="description" content="SILVER: Self-Improving Loops via Verification for Robot-Use Agents.">
+  <meta property="og:title" content="SILVER: Self-Improving Loops via Verification for Robot-Use Agents">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600&family=Inter:wght@400;500;600&display=swap">
+  <style>
+    :root{
+      --page:#ffffff; --band:#f5f5f7; --hair:#d2d2d7;
+      --ink:#1d1d1f; --ink2:#6e6e73; --ink3:#86868b;
+      --accent:#8a1527;
+      --display:"Inter Tight","Inter","Helvetica Neue",Arial,sans-serif;
+      --text:"Inter","Helvetica Neue",Arial,sans-serif;
+      --gut:20px;
+    }
+    *,*::before,*::after{box-sizing:border-box}
+    html{-webkit-text-size-adjust:100%}
+    body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--page);color:var(--ink);
+      font:400 17px/1.5 var(--text);-webkit-font-smoothing:antialiased}
+    a{color:var(--accent);text-decoration:none}
+
+    .nav{position:fixed;z-index:50;top:8px;left:50%;transform:translateX(-50%);
+      width:min(1060px,calc(100% - 16px));height:52px;display:flex;align-items:center;
+      padding:0 18px;border-radius:18px;background:rgba(255,255,255,.8);
+      -webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);
+      box-shadow:0 0 0 1px rgba(0,0,0,.06),0 6px 24px rgba(0,0,0,.04)}
+    .nav-title{font:600 17px/1 var(--display);color:var(--ink);letter-spacing:-.01em}
+
+    main{flex:1}
+    .wrap{width:min(1040px,calc(100% - 2*var(--gut)));margin-inline:auto}
+    .hero{padding:120px 0 48px;text-align:center}
+    .hero-name{font:600 56px/1 var(--display);letter-spacing:-.03em;margin:0}
+    .hero-title{font:600 22px/1.2 var(--display);letter-spacing:-.015em;color:var(--ink2);
+      margin:18px auto 0;max-width:34ch;text-wrap:balance}
+    .authors{margin:32px 0 0;font:500 17px/1.6 var(--text)}
+    .authors a{color:inherit;border-bottom:1px solid var(--hair)}
+    .authors a:hover{color:var(--accent);border-bottom-color:currentColor}
+    .authors sup,.affil sup,.affil-note sup{font-size:.7em;margin-left:1px}
+    .affil{margin:6px 0 0;color:var(--ink2);font-size:15px}
+    .affil span{white-space:nowrap}
+    .affil span + span{margin-left:18px}
+    .affil-note{margin:6px 0 0;color:var(--ink3);font-size:13px}
+
+    .soon{padding:0 0 96px}
+    .soon-card{max-width:720px;margin:0 auto;padding:56px 24px;border-radius:24px;background:var(--band);text-align:center}
+    .soon-card h2{font:600 40px/1.05 var(--display);letter-spacing:-.025em;margin:0}
+
+    .foot{background:var(--band);padding:32px 0 40px;color:var(--ink3);font-size:13px;text-align:center}
+    .foot p{margin:0}
+    .foot a{color:var(--ink2)}
+
+    @media (min-width:735px){
+      .hero{padding-top:150px}
+      .hero-name{font-size:80px}
+      .hero-title{font-size:30px}
+      .soon-card{padding:80px 24px}
+      .soon-card h2{font-size:56px}
+    }
+    @media (min-width:1069px){
+      .hero-name{font-size:96px}
+      .hero-title{font-size:34px}
+    }
+  </style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Page">
+  <a class="nav-title" href="#top">SILVER</a>
+</nav>
+
+<main id="main">
+  <header id="top" class="hero">
+    <div class="wrap">
+      <h1 class="hero-name">SILVER</h1>
+      <p class="hero-title">Self-Improving Loops via Verification for Robot-Use Agents</p>
+      <p class="authors">
+        <a href="https://changbeendata.github.io/">Changbeen Kim</a><sup>1*</sup>,
+        Kipyo Kim<sup>2*</sup>,
+        Sungjun An<sup>3</sup>,
+        Dong-Hee Kim<sup>1</sup>,
+        Hyunjee Song<sup>1</sup>,
+        <a href="https://utl.korea.ac.kr/team/" target="_blank" rel="noopener">Donghyun Kim</a><sup>1</sup>
+      </p>
+      <p class="affil">
+        <span><sup>1</sup>Korea University</span>
+        <span><sup>2</sup>Sungkyunkwan University</span>
+        <span><sup>3</sup>Kangnam University</span>
+      </p>
+      <p class="affil-note"><sup>*</sup>Equal contribution</p>
+    </div>
+  </header>
+
+  <section class="soon" aria-label="Coming soon">
+    <div class="wrap">
+      <div class="soon-card">
+        <h2>Coming Soon!</h2>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Layout and type ideas from the <a href="https://agentmimic.github.io/" target="_blank" rel="noopener">AgentMimic</a> project page.</p>
+  </div>
+</footer>
+
+</body>
+</html>

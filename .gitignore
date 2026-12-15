@@ -1,3 +1,6 @@
 스크린샷*.png
 Screenshot*.png
 .DS_Store
+
+# Papers under review (do not publish)
+data/publications/silver/
