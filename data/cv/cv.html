@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CV - Changbeen Kim</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/aaaakshat/cm-web-fonts@latest/font/Serif/cmun-serif.css">
+<style>
+  @page { size: Letter; margin: 0.5in 0.5in 0.55in; }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    font-family: "Computer Modern Serif", "Latin Modern Roman", "Times New Roman", serif;
+    font-size: 10.5pt;
+    line-height: 1.22;
+    color: #000;
+  }
+
+  @media screen {
+    body { background: #eee; }
+    .page { width: 8.5in; margin: 24px auto; padding: 0.5in; background: #fff; box-shadow: 0 2px 12px rgba(0,0,0,.15); }
+  }
+
+  a { color: inherit; text-decoration: none; }
+
+  h1 {
+    text-align: center;
+    font-size: 19pt;
+    font-weight: bold;
+    letter-spacing: 0.04em;
+    margin: 0 0 6pt;
+  }
+
+  .contact { text-align: center; margin: 0 0 14pt; }
+  .contact .dia { margin: 0 4pt; font-size: 8pt; vertical-align: 1pt; }
+
+  h2 {
+    font-size: 10.5pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin: 14pt 0 5pt;
+    padding-bottom: 2pt;
+    border-bottom: 0.8pt solid #000;
+    break-after: avoid;
+  }
+
+  p { margin: 0 0 6pt; text-align: justify; hyphens: auto; }
+
+  .entry { margin: 0 0 9pt; break-inside: avoid; }
+  .entry:last-child { margin-bottom: 0; }
+
+  .row { display: flex; justify-content: space-between; gap: 12pt; }
+  .row .when { font-style: italic; white-space: nowrap; padding-right: 1.5pt; }
+
+  .b { font-weight: bold; }
+  .i { font-style: italic; }
+
+  .pub { margin: 0 0 7pt; break-inside: avoid; }
+  .pub .t { font-weight: bold; }
+  .pub .v { font-style: italic; }
+
+  ul { margin: 2pt 0 0; padding-left: 22pt; break-inside: avoid; }
+  li { margin: 0 0 3pt; }
+  li .row { width: 100%; }
+
+  .note { font-size: 9pt; margin-top: -2pt; }
+
+  .updated { text-align: right; font-style: italic; font-size: 9pt; margin-top: 10pt; padding-right: 1.5pt; }
+</style>
+</head>
+<body>
+<div class="page">
+
+<h1>CHANGBEEN KIM</h1>
+<div class="contact">
+  Contact : <a href="mailto:twenty200@korea.ac.kr">twenty200@korea.ac.kr</a><span class="dia">&#9671;</span><a href="https://changbeendata.github.io">https://changbeendata.github.io</a><span class="dia">&#9671;</span><a href="https://github.com/changbeendata">github.com/changbeendata</a>
+</div>
+
+<h2>Research Interest</h2>
+<p>My long-term research goal is to develop reliable AI systems that can perceive, reason, and act in complex real-world environments. To this end, my research focuses on verification as a core mechanism for reliability, enabling models to check whether their understanding and actions are actually grounded in what they observe. In particular, I explore how multimodal models, such as Video-LLMs, can verify fine-grained visual evidence over time, and how such verification can drive self-improving loops for agentic robotics. Through this line of research, I aim to contribute to trustworthy agents that can recognize and correct their own mistakes.</p>
+<p>Keywords: Verification, Video-LLM, Multimodal LLM, Agentic Robotics</p>
+
+<h2>Education</h2>
+<div class="entry">
+  <div class="row"><span class="b">Korea University</span><span class="when">Mar. 2026 &ndash; Aug. 2027 (Expected)</span></div>
+  <div class="i">M.S. in Artificial Intelligence</div>
+  <div>Research Advisor: Prof. Donghyun Kim</div>
+  <div>Current GPA: 4.42/4.50</div>
+</div>
+<div class="entry">
+  <div class="row"><span class="b">Korea University</span><span class="when">Mar. 2022 &ndash; Feb. 2026</span></div>
+  <div class="i">B.E. in Data Science</div>
+  <div>GPA: 3.98/4.50</div>
+</div>
+
+<h2>Publications</h2>
+<div class="note">* indicates equal contribution.</div>
+<div style="height:5pt"></div>
+<div class="pub">
+  <div class="t">[C2] VidOmni-Bench: A Benchmark for Fine-Grained Video Understanding via Spatio-Temporal Event Verification across Complexity and Duration</div>
+  <div><b>Changbeen Kim</b>, Junwon Chang, Kipyo Kim, Risa Shinoda, Kuniaki Saito, Donghyun Kim</div>
+  <div><span class="v">Empirical Methods in Natural Language Processing (EMNLP)</span>, 2026</div>
+</div>
+<div class="pub">
+  <div class="t">[C1] Beyond Visual Boundaries: Rethinking Scene Segmentation for Movie RAG</div>
+  <div>Dong-Hee Kim, Seonwoo Choi, <b>Changbeen Kim</b>, Jungmyung Wi, Juyeon Ko, Youngju Choi, Il Hyeon Mun, Hyunwoo J. Kim, Donghyun Kim</div>
+  <div><span class="v">Neural Information Processing Systems (NeurIPS) Evaluations and Datasets Track</span>, 2026</div>
+</div>
+
+<h2>Preprints &amp; Under Review</h2>
+<div class="pub">
+  <div class="t">[P4] SILVER: Self-Improving Loops via Verification for Robot-Use Agents</div>
+  <div><b>Changbeen Kim</b>*, Kipyo Kim*, Sungjun An, Dong-Hee Kim, Hyunjee Song, Donghyun Kim</div>
+  <div><span class="v">Under Review</span></div>
+</div>
+<div class="pub">
+  <div class="t">[P3] Are We on the Right Subtask? Action-Grounded Subtask Annotation via Video&ndash;Proprioception Alignment</div>
+  <div>Junwon Chang*, SangWook Lee*, <b>Changbeen Kim</b>, Donghyun Kim</div>
+  <div><span class="v">Under Review</span></div>
+</div>
+<div class="pub">
+  <div class="t">[P2] Grounding Confusable Movie Moments</div>
+  <div>Dong-Hee Kim, Seonwoo Choi, <b>Changbeen Kim</b>, Juyeon Ko, Youngju Choi, Il Hyeon Mun, Hyunwoo J. Kim, Donghyun Kim</div>
+  <div><span class="v">arXiv preprint</span>, 2026</div>
+</div>
+<div class="pub">
+  <div class="t">[P1] Seeing or Guessing? Benchmarking Visual Evidence Grounding in Multimodal LLMs</div>
+  <div>SangWook Lee, Young Kyun Jang, <b>Changbeen Kim</b>, HyunBeom Cho, Haewon Jeong, Donghyun Kim</div>
+  <div><span class="v">Under Review</span></div>
+</div>
+
+<h2>Patents</h2>
+<div class="pub">
+  <div class="t">[PT1] Method and Apparatus for Evaluating Visual Grounding Capability of Multimodal Model</div>
+  <div>Donghyun Kim, HyunBeom Cho, SangWook Lee, <b>Changbeen Kim</b></div>
+  <div><span class="v">KR Patent Application No. 10-2026-0161754</span>, filed Aug. 2026</div>
+</div>
+
+<h2>Experience</h2>
+<ul>
+  <li><div class="row"><span>Lab Leader, UTL Lab @ Korea University</span><span class="when">Mar. 2026 - Present</span></div></li>
+  <li><div class="row"><span>Teaching Assistant, COSE361 Artificial Intelligence</span><span class="when">Sep. 2025 - Dec. 2025</span></div></li>
+  <li><div class="row"><span>Student President, Korea University Department of Data Science</span><span class="when">Sep. 2023 - Sep. 2024</span></div></li>
+</ul>
+
+<div class="updated">Last updated December 2026</div>
+
+</div>
+</body>
+</html>
